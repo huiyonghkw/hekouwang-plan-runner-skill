@@ -7,6 +7,7 @@
 - 补充 ClawHub `metadata.openclaw.requires.bins: [git]` 依赖声明。
 - 描述补充“只使用本机全局 Git ignore”，避免能力披露缺口。
 - README 移除对包外体检脚本的直接调用，改为外部工具说明。
+- 许可文件改为 `LICENSE.md`，兼容 SkillHub 文件类型白名单；README 补充 Git 前置条件。
 
 ## 0.2.1 — 2026-12-10
 

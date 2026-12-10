@@ -2,7 +2,7 @@
 
 把需要跨会话推进的项目想法、方案、阶段计划、执行进度和复盘，整理为可追踪的本地过程文件。它管理的是「过程」，不替代 PRD、技术方案、上线文档或其他正式交付物。
 
-当前版本：`0.2.2`。许可：[MIT-0](LICENSE)。版本变更见 [`CHANGELOG.md`](CHANGELOG.md)。
+当前版本：`0.2.2`。许可：[MIT-0](LICENSE.md)。版本变更见 [`CHANGELOG.md`](CHANGELOG.md)。
 
 ## 何时使用
 
@@ -79,6 +79,7 @@ Claude Code 可将软链放到 `~/.claude/skills/`。安装后直接对 Agent �
 ## 前置条件与安全边界
 
 - 需要支持 Skill 的 Agent 宿主。
+- 需要 `git` 命令用于检查 `.plan-runner/` 是否被忽略。
 - 不读取 `.env*`、证书或密钥文件。
 - 不自动 `git commit` / `push`。
 - 不代发布、代上线、代同步测试环境。
