@@ -1,8 +1,8 @@
-# 会勇禾口王项目规划执行流程管家
+# 会勇禾口王·项目规划执行流程管家
 
 把需要跨会话推进的项目想法、方案、阶段计划、执行进度和复盘，整理为可追踪的本地过程文件。它管理的是「过程」，不替代 PRD、技术方案、上线文档或其他正式交付物。
 
-当前版本：`0.2.1`。许可：[MIT-0](LICENSE)。版本变更见 [`CHANGELOG.md`](CHANGELOG.md)。
+当前版本：`0.2.2`。许可：[MIT-0](LICENSE)。版本变更见 [`CHANGELOG.md`](CHANGELOG.md)。
 
 ## 何时使用
 
@@ -86,10 +86,6 @@ Claude Code 可将软链放到 `~/.claude/skills/`。安装后直接对 Agent �
 
 ## 验证
 
-本仓库是纯指令型 Skill，没有构建或测试脚本。可使用 Skill Doctor 做结构检查：
-
-```bash
-python3 /path/to/hekouwang-claude-skill-doctor-skill/check.py .
-```
+本仓库是纯指令型 Skill，没有构建或测试脚本。结构自检可使用外部 Skill Doctor 工具；该工具不属于本包运行时依赖，也不在发布包内。
 
 完整模板、状态规则和触发示例以 [`SKILL.md`](SKILL.md) 为准。

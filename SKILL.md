@@ -1,17 +1,20 @@
 ---
 name: hekouwang-plan-runner-skill
-description: "会勇禾口王项目规划执行流程管家：把需要跨会话推进的产品想法、方案、阶段计划、执行进度与复盘持久化到项目根 `.plan-runner/`，每个可验证节点完成后停下等确认。何时用：用户要求记录产品想法、把较复杂想法拆成落地计划、继续或收尾已有 `.plan-runner/` 事项，或提到 plan runner / PDCA。不用于：单次简单问答、一行代码小修、仅撰写正式 PRD/上线文档、没有项目载体的泛泛待办。"
+description: "会勇禾口王·项目规划执行流程管家：把需要跨会话推进的产品想法、方案、阶段计划、执行进度与复盘持久化到项目根 `.plan-runner/`，只使用本机全局 Git ignore，每个可验证节点完成后停下等确认。何时用：用户要求记录产品想法、把较复杂想法拆成落地计划、继续或收尾已有 `.plan-runner/` 事项，或提到 plan runner / PDCA。不用于：单次简单问答、一行代码小修、仅撰写正式 PRD/上线文档、没有项目载体的泛泛待办。"
 license: MIT-0
 metadata:
-  version: 0.2.1
+  version: 0.2.2
   slug: hekouwang-plan-runner-skill
-  displayName: 会勇禾口王项目规划执行流程管家
+  displayName: 会勇禾口王·项目规划执行流程管家
   homepage: https://github.com/huiyonghkw/hekouwang-plan-runner-skill
-  tags: planning, project-management, workflow, process, pdca
+  tags: [planning, project-management, workflow, process, pdca]
   summary: 想法 → 方案 → 落地规划 → 执行安排 → 结果复盘；过程态落在项目根 .plan-runner/，不入版本库；每个可验证节点停下来等确认。
+  openclaw:
+    requires:
+      bins: [git]
 ---
 
-# 会勇禾口王项目规划执行流程管家
+# 会勇禾口王·项目规划执行流程管家
 
 > **定位**：管「过程」，不写「交付物」。解决想法丢失、方案没落地、进度说不清、做完不复盘四个问题。
 > PRD、上线文档、运营手册由对应 Skill 写；本 Skill 只负责把它们串进同一条过程里。
