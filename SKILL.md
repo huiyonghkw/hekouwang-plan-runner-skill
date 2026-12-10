@@ -6,6 +6,7 @@ metadata:
   version: 0.2.1
   slug: hekouwang-plan-runner-skill
   displayName: 会勇禾口王项目规划执行流程管家
+  homepage: https://github.com/huiyonghkw/hekouwang-plan-runner-skill
   summary: 想法 → 方案 → 落地规划 → 执行安排 → 结果复盘；过程态落在项目根 .plan-runner/，不入版本库；每个可验证节点停下来等确认。
 ---
 
