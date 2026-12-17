@@ -3,7 +3,7 @@ name: hekouwang-plan-runner-skill
 description: "会勇禾口王·项目规划执行流程管家：把需要跨会话推进的产品想法、方案、阶段计划、执行进度与复盘持久化到项目根 `.plan-runner/`，维护里程碑实际日期与时间甘特图，只使用本机全局 Git ignore，每个可验证节点完成后停下等确认；规划确认后可按需生成可移植的 Agent 执行 Prompt，支持主 Agent 派多个子代理并行落地。何时用：用户要求记录产品想法、把较复杂想法拆成落地计划、生成 Agent 执行 Prompt、继续或收尾已有 `.plan-runner/` 事项，或提到 plan runner / PDCA。不用于：单次简单问答、一行代码小修、仅撰写正式 PRD/上线文档、没有项目载体的泛泛待办。"
 license: MIT-0
 metadata:
-  version: 0.4.0
+  version: 0.4.1
   slug: hekouwang-plan-runner-skill
   displayName: 会勇禾口王·项目规划执行流程管家
   homepage: https://github.com/huiyonghkw/hekouwang-plan-runner-skill
@@ -141,7 +141,7 @@ metadata:
 > 截至 2026-12-17。条形表示已验收的实际工作区间，按起止日期含首尾换算；菱形表示暂停、规划或调研状态节点。未批准实施的事项不生成未来排期条形。
 
 ```mermaid
-%%{init: {"gantt": {"barHeight": 32, "barGap": 16, "topPadding": 64, "leftPadding": 120, "rightPadding": 80, "fontSize": 14, "sectionFontSize": 16}}}%%
+%%{init: {"gantt": {"barHeight": 32, "barGap": 16, "topPadding": 64, "leftPadding": 16, "rightPadding": 8, "fontSize": 14, "sectionFontSize": 16}}}%%
 gantt
     title <项目名>里程碑时间线（截至 2026-12-17）
     dateFormat YYYY-MM-DD
@@ -165,6 +165,8 @@ gantt
 - 不编造未来目标或排期。只有用户明确批准的未来目标才可画目标条形，并在名称中明确标注“目标”。
 - 图表标题写明“截至 YYYY-MM-DD”，任务 ID 使用稳定 ASCII；状态、日期或归档链接变化后，同步更新表格和甘特图。
 - 里程碑密集时，通过 `init` 增大 `barHeight`、`barGap` 和 `topPadding`，并使用 `tickInterval 2day` 降低横轴标签密度；默认行高 32、行距 16、顶部留白 64。
+- 阅读器会自动规范化甘特图分段与版式：连续分段合并为铺满画布宽度的圆角卡片，卡片左右留白由阅读器统一控制为 `clamp(20px, 2.4vw, 28px)`，分段内首行顶部与末行底部各留 `8px`、相邻分段间距 `6px`；图表按正文容器可用宽度原生铺满，始终保留「专注查看图表」入口，并在专注浮层中按更宽画布等比铺满。
+- 不要用空任务或额外的 `leftPadding` / `rightPadding` 制造卡片外侧留白；模板中的 `leftPadding: 16`、`rightPadding: 8` 只控制时间轴与任务条的水平范围，分段卡片宽度和卡片外侧留白由阅读器统一处理。
 
 ## 5. Agent 执行 Prompt（按需生成）
 
